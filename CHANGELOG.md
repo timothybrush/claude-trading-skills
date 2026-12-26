@@ -4,6 +4,8 @@ All notable changes to this repository are recorded here in [Keep a Changelog](h
 
 ## [Unreleased]
 
+- The installation guides now point to the latest release first. Run `python3 scripts/release_assets.py verify-download --asset downloads/position-sizer.skill` to check one package against the same release’s `SHA256SUMS` without downloading every skill (Refs #299).
+
 - Market News Analyst now multiplies the price and breadth score by the forward factor, matching the worked examples. Events with missing price or breadth data stay outside the rankings (Refs #496).
 - Strategy Research Journal now accepts spaces and tabs before any event in a JSONL import (#1315).
 - Workflow validation now reports `WF-PARSE` when `required_skills` or `optional_skills` is explicitly set to a non-list value such as `false`, `0`, `{}`, `""` or `null`. Omitted fields still default to empty lists (#1302).
